@@ -1,2 +1,2 @@
-# web Designing Projects
+# Web Designing Projects
 Saturn Text Editor : HTML, CSS, JS
